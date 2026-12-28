@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<!--
+Eastside Automotive Inc, Ellensburg WA. Spec demo by Foresight Productions.
+Idea: a real rainbow once stood over this shop and somebody there took the picture. You see it the way you see a rainbow on a bad car day: through a wet windshield, one wiper swing at a time.
+Motion verb: arc. The wiper turns on the exact center of the rainbow in the photo, so the tip of the blade draws it.
+Signature moment: "It was fine yesterday." finger-written in the fog, then one slow wiper swing takes the words away and leaves the rainbow standing over 500 S. Main Street. Two and a half swipes.
+Material: their own rainbow photo, water on glass, the yellow sign, the cream wall, the Beetle.
+Fonts: Krona One for the few big lines, Karla for everything a customer reads.
+Color: committed. Storm gray holds the page, the shop's own sign yellow floods one section, the painted wall holds the rest. The only rainbow is the real one.
+ storm oklch(24% .018 275)   cloud oklch(46% .018 275)   mist oklch(88% .008 260)
+ wall  oklch(94% .016 130)   sign  oklch(86% .16 88)     red  oklch(45% .17 28)   door oklch(36% .06 158)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eastside Automotive | Auto repair in Ellensburg WA since 1984</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Auto repair at 500 S. Main Street, Ellensburg, since 1984. Monday to Friday 8:30 to 4, Saturday by appointment. (509) 962-8484.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1e1f27">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eastside Automotive">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-eastsideauto/">
+<meta property="og:title" content="It was fine yesterday. | Eastside Automotive, Ellensburg">
+<meta property="og:description" content="Auto repair at 500 S. Main Street since 1984. Tell us what it is doing.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-eastsideauto/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rainbow over the Eastside Automotive shop in Ellensburg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="It was fine yesterday. | Eastside Automotive, Ellensburg">
+<meta name="twitter:description" content="Auto repair at 500 S. Main Street since 1984. Tell us what it is doing.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-eastsideauto/assets/og.jpg">
+<link rel="preload" href="assets/krona.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Eastside Automotive Inc","telephone":"+1-509-962-8484","foundingDate":"1984","address":{"@type":"PostalAddress","streetAddress":"500 South Main Street","addressLocality":"Ellensburg","addressRegion":"WA","postalCode":"98926","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"16:00"}}</script>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('cine')</script>
+<style>
+@font-face{font-family:Krona;src:url(assets/krona.woff2) format('woff2');font-display:swap}
+@font-face{font-family:KronaFall;src:local('Arial Bold'),local('Arial-BoldMT');size-adjust:128%;ascent-override:80%;descent-override:22%}
+@font-face{font-family:Karla;src:url(assets/karla.woff2) format('woff2');font-weight:400 700;font-display:swap}
+:root{--storm:oklch(24% .018 275);--cloud:oklch(46% .018 275);--mist:oklch(88% .008 260);--wall:oklch(94% .016 130);--sign:oklch(86% .16 88);--red:oklch(45% .17 28);--door:oklch(36% .06 158);--g:clamp(20px,4.6vw,76px);--big:Krona,KronaFall,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{font:400 18px/1.5 Karla,system-ui,sans-serif;color:var(--storm);background:var(--wall);overflow-x:clip}
+::selection{background:var(--sign);color:var(--storm)}
+img,picture{display:block;max-width:100%}img{height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2{font:400 1em/1.16 var(--big);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(33px,5vw,78px)}
+button,input,textarea,select{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:0;border-radius:9px;background:var(--storm);color:var(--wall);font-weight:700;text-decoration:none;cursor:pointer;transition:background-color .2s}
+.btn:hover{background:var(--door)}
+.btn.y{background:var(--sign);color:var(--storm)}.btn.y:hover{background:oklch(92% .13 92)}
+.skip{position:fixed;left:12px;top:-80px;z-index:99;background:var(--sign);padding:12px 18px}.skip:focus{top:12px}
+
+#nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:6px var(--g);color:var(--wall);background:var(--storm)}
+.brand{display:flex;align-items:center;min-height:48px;text-decoration:none;font:400 17px/1 var(--big);letter-spacing:-.03em;position:relative;z-index:2}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{white-space:nowrap;text-decoration:none;font-weight:500;min-height:48px;display:flex;align-items:center}
+.nav-links a:hover{text-decoration:underline}
+.nav-links .tel{font-weight:700;color:var(--sign)}
+.nav-toggle{display:none}#nav :focus-visible,.top :focus-visible,.day :focus-visible,.end :focus-visible{outline-color:var(--sign)}
+@media(max-width:1060px){.nav-links{gap:18px;font-size:17px}.brand{font-size:15px}}
+@media(max-width:768px){
+ .brand{font-size:17px}
+ .nav-toggle{display:grid;place-content:center;gap:7px;width:48px;height:48px;margin-right:-10px;background:none;border:0;cursor:pointer;position:relative;z-index:2}
+ .nav-toggle i{display:block;width:26px;height:3px;border-radius:2px;background:currentColor;transition:transform .25s}
+ #nav.open .nav-toggle i:first-child{transform:translateY(5px) rotate(45deg)}#nav.open .nav-toggle i:last-child{transform:translateY(-5px) rotate(-45deg)}
+ .nav-links{position:fixed;inset:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:90px var(--g) 60px;background:var(--storm);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ #nav.open .nav-links{visibility:visible;opacity:1}
+ .nav-links a{font:400 27px/1.2 var(--big);letter-spacing:-.03em;min-height:60px}
+}
+
+/* the windshield */
+.top{position:relative;background:var(--storm);color:var(--wall)}
+.a{position:relative;height:100svh;min-height:600px;overflow:clip;background:linear-gradient(oklch(38% .014 275),oklch(52% .014 275) 60%)}
+.shop{position:absolute;inset:0}
+.shop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 62%}
+.shop::after{content:"";position:absolute;inset:0;background:linear-gradient(oklch(24% .018 275/.72),oklch(24% .018 275/.28) 42%,transparent 60%,oklch(20% .018 275/.86) 88%)}
+.fog{display:none}
+h1{position:absolute;left:var(--g);right:var(--g);top:clamp(104px,18svh,190px);text-align:center;font-size:min(13vw,9svh);line-height:1.12}
+.ln{display:inline-block;white-space:nowrap}
+.low{position:absolute;left:var(--g);right:var(--g);bottom:clamp(22px,5svh,50px);max-width:34rem}
+.low p{font-size:clamp(18px,1.5vw,22px);line-height:1.4;font-weight:600;margin-bottom:16px;text-wrap:pretty}
+.act{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.act .t{font-weight:700;min-height:48px;display:flex;align-items:center}
+.done{padding:44px var(--g) 60px;text-align:center}
+.done h2{font-size:clamp(30px,5vw,72px);line-height:1.18}
+.done p{margin-top:12px;font-weight:600;font-size:clamp(18px,1.5vw,22px)}
+@media(min-width:900px){h1{font-size:min(9.4vw,17svh);top:19svh}}
+@media(max-width:768px){.a .shop img{height:auto;top:auto;bottom:-2vw;left:-18vw;width:168vw;max-width:none;mask-image:linear-gradient(transparent,#111 12%)}}
+.cine #top{height:350svh}
+.cine .scene{position:sticky;top:0;height:100svh;overflow:clip}
+.cine .a{position:absolute;inset:0;height:auto;min-height:0}
+.cine .shop::after{opacity:0}
+.cine .fog{display:block;position:absolute;inset:0}.cine .fog img{width:100%;height:100%;object-fit:cover}
+.cine h1,.cine .low{color:var(--storm);z-index:5}
+.cine .home,.cine .home canvas{position:absolute;inset:0;width:100%;height:100%}.home canvas{opacity:0;transition:opacity .45s}.home canvas.on{opacity:1}
+.cine.gl h1 .ln{opacity:0}
+.cine .done{position:absolute;z-index:6;inset:0;padding:0;visibility:hidden;pointer-events:none}
+.cine .done h2{position:absolute;left:0;right:0;top:13svh;font-size:min(8.7vw,7.4svh);line-height:1.2;transform-origin:50% 130svh}
+.cine .done p{position:absolute;left:var(--g);right:var(--g);text-wrap:balance;top:calc(13svh + min(8.7vw,7.4svh)*2.4 + 14px);font-size:18px;margin:0;line-height:1.35}
+@media(max-width:899px){.cine .gr{display:none}}
+.cine .gr{position:absolute;inset:auto 0 0;height:42%;z-index:4;opacity:0;pointer-events:none;background:linear-gradient(transparent,oklch(20% .018 275/.9) 78%)}
+@media(min-width:900px){.cine .done h2{top:25svh;left:6%;width:88%;font-size:min(4.8vw,8.2svh)}.cine .done p{top:auto;bottom:clamp(24px,4svh,44px);font-size:clamp(18px,1.5vw,22px)}.cine .gr{height:20%}}
+
+/* what is it doing */
+.tell{background:var(--sign);padding:clamp(60px,7.5vw,120px) var(--g)}
+.tell h2{color:var(--red)}
+.say{font:400 clamp(24px,3.7vw,58px)/1.62 var(--big);letter-spacing:-.035em;margin:clamp(20px,2.6vw,40px) 0;max-width:25em}
+.say label{position:relative;display:inline-block;max-width:100%}
+.say select{appearance:none;-webkit-appearance:none;max-width:100%;border:0;border-bottom:4px solid var(--red);border-radius:0;background:none;color:var(--red);padding:0 .9em 0 0;min-height:44px;line-height:1.3;cursor:pointer;letter-spacing:inherit;text-overflow:ellipsis;field-sizing:content;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 8l8 9 8-9' fill='none' stroke='%23941d10' stroke-width='4'/%3E%3C/svg%3E") right .1em center/.55em no-repeat}
+.say select:hover{border-color:var(--storm)}.say option{font:400 17px Karla,sans-serif;color:#1e1f27;letter-spacing:0}
+.say i{font-style:normal}
+.then{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}
+.then p{flex:1 1 20em;max-width:34em;font-size:19px;font-weight:500}
+
+/* the front of the shop */
+.front img{width:100%;aspect-ratio:1000/761;object-fit:cover}
+.works{padding:clamp(48px,6vw,96px) var(--g) clamp(56px,7vw,110px);display:grid;gap:30px clamp(36px,7vw,120px)}
+.makes{font-size:clamp(19px,1.6vw,23px);line-height:1.55;font-weight:500;margin-top:18px;max-width:34em;text-wrap:pretty}
+.makes span{white-space:nowrap}.makes .me{background:var(--sign);padding:.1em .3em;margin:0 -.3em;border-radius:5px}
+.fix h3{font-size:19px;font-weight:700;margin-bottom:8px}
+.fix ul{list-style:none;padding:0;font-size:19px;font-weight:500}.fix li{padding:10px 0;border-top:2px solid var(--door)}.fix li:last-child{border-bottom:2px solid var(--door)}
+@media(min-width:760px){.front img{aspect-ratio:1920/722}.works{grid-template-columns:1.55fr 1fr;align-items:end}}
+
+/* Lou */
+.lou{background:var(--door);color:var(--wall);padding:clamp(60px,7.5vw,120px) var(--g)}
+.lou blockquote{font:400 clamp(25px,3.7vw,58px)/1.34 var(--big);letter-spacing:-.035em;max-width:21em;text-wrap:balance}
+.lou p{margin-top:22px;font-size:18px}
+
+/* the working day is an arc too */
+.day{background:var(--storm);color:var(--wall);padding:clamp(60px,7.5vw,120px) var(--g)}
+.day svg{display:block;width:100%;max-width:980px;margin:clamp(26px,3vw,46px) auto 0;overflow:visible}
+.day .tr{fill:none;stroke:var(--cloud);stroke-width:5}.day .go{fill:none;stroke:var(--sign);stroke-width:12;stroke-linecap:round}
+.day .now{fill:var(--wall)}
+.day .ends{display:flex;justify-content:space-between;max-width:980px;margin:16px auto 0;font:400 clamp(20px,3vw,40px)/1.2 var(--big);letter-spacing:-.035em}
+.day dl{display:grid;gap:2px;margin:26px auto 0;max-width:980px;font-size:19px}
+.day dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid var(--cloud)}.day dt{font-weight:700}
+.state{margin-top:12px;font-size:20px;font-weight:500;max-width:32em}
+@media(min-width:760px){.day dl{grid-template-columns:repeat(3,1fr);gap:34px}.day dl div{display:block}}
+
+/* bring it in */
+.end{background:var(--storm);color:var(--wall);display:grid}
+.car{position:relative;min-height:0}.car img{width:100%;aspect-ratio:1.05;object-fit:cover;object-position:30% 70%}
+.ask{padding:clamp(44px,6vw,96px) var(--g) 50px}
+.num{display:inline-flex;align-items:center;min-height:56px;font:400 clamp(27px,7.9vw,50px)/1.1 var(--big);letter-spacing:-.04em;white-space:nowrap;color:var(--sign);text-decoration:none;margin:12px 0 4px}
+.num:hover{text-decoration:underline}
+form{display:grid;gap:16px;margin-top:24px;max-width:36rem}
+form label{font-weight:700;display:grid;gap:5px}
+form input,form textarea{width:100%;border:0;border-radius:9px;background:var(--wall);color:var(--storm);padding:12px 14px;min-height:52px;font-weight:500;resize:vertical}
+.note{font-weight:700}.note:empty{display:none}
+address{font-style:normal;margin-top:28px;font-size:18px}address a{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+@media(min-width:900px){.end{grid-template-columns:1fr 1fr}.car img{position:absolute;inset:0;height:100%;aspect-ratio:auto}.num{font-size:clamp(34px,3.7vw,60px)}}
+.foot{background:var(--storm);color:var(--wall);border-top:1px solid var(--cloud);padding:20px var(--g);display:flex;flex-wrap:wrap;gap:4px 30px;justify-content:space-between;align-items:center;font-size:17px}.foot a{min-height:44px;display:inline-flex;align-items:center}
+.bar{display:none}
+@media(max-width:768px){
+ .foot{padding-bottom:26px}
+ .bar{position:fixed;inset:auto 0 0;z-index:40;display:grid;grid-template-columns:1.2fr 1fr;transition:transform .3s,visibility .3s;padding-bottom:env(safe-area-inset-bottom);background:var(--storm);border-top:1px solid var(--cloud)}
+ .bar.off{transform:translateY(110%);visibility:hidden}
+ .bar a{min-height:56px;display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:17px;color:var(--wall)}.bar a:first-child{background:var(--sign);color:var(--storm)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tell">Skip to what is it doing</a>
+<nav id="nav" aria-label="Main">
+<a class="brand" href="#top">Eastside Automotive</a>
+<div class="nav-links" id="links"><a href="#tell">What's it doing?</a><a href="#works">What we fix</a><a href="#hours">Hours</a><a href="#ask">Request a quote</a><a class="tel" href="tel:+15099628484">(509) 962-8484</a></div>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+</nav>
+<main>
+<section class="top" id="top" aria-label="Eastside Automotive, Ellensburg"><div class="scene">
+<div class="a">
+<div class="shop"><img src="assets/shop.webp" srcset="assets/shop-m.webp 1280w, assets/shop.webp 2048w" sizes="(max-width:768px) 168vw, 100vw" width="2048" height="1536" alt="A full rainbow against a dark storm sky, standing over the back of the Eastside Automotive shop, with a cream Volkswagen Beetle by the lift"></div>
+<div class="fog"><picture><source media="(max-width:768px)" srcset="assets/fog-m.webp" width="780" height="1688"><img src="assets/fog.webp" width="1440" height="900" fetchpriority="high" alt=""></picture></div>
+<div class="home"></div>
+<h1><span class="ln">It was</span> <span class="ln">fine</span> <br class="wide"><span class="ln">yesterday.</span></h1>
+<div class="low"><p>Auto repair at 500 S. Main Street in Ellensburg, since 1984.</p><div class="act"><a class="btn" href="#tell">Tell us what it's doing</a><a class="t" href="tel:+15099628484">(509) 962-8484</a></div></div>
+</div>
+<div class="gr"></div>
+<div class="done"><h2>This one ends <br>at a repair shop.</h2><p>That's our shop, really. 500 S. Main Street, Ellensburg.</p></div>
+</div></section>
+
+<section class="tell" id="tell" aria-labelledby="th">
+<h2 id="th">What's it doing?</h2>
+<p class="say" id="say"><i>My</i> <label><select aria-label="Make of car" data-k="make"><option value="car">car</option></select></label> <label><select aria-label="What it does" data-k="does"><option>makes a noise</option><option>shakes</option><option>pulls to one side</option><option>leaks something</option><option>won't start</option><option>has a light on</option><option>won't blow cold air</option><option>slips out of gear</option><option>smells funny</option></select></label> <label><select aria-label="When it does it" data-k="when"><option>when I brake</option><option>when I turn</option><option>when it's cold</option><option>when it's hot</option><option>on the highway</option><option>all the time</option><option>only when nobody's watching</option></select>.</label> <i>It</i> <label><select aria-label="Can you drive it" data-k="can"><option>still drives</option><option>barely drives</option><option>isn't going anywhere</option></select>.</label></p>
+<div class="then"><a class="btn" id="use" href="#ask">Put that in my request</a><p id="hint" aria-live="polite">Or say it out loud: <a href="tel:+15099628484">(509) 962-8484</a>.</p></div>
+</section>
+
+<section class="front" id="works" aria-labelledby="wh">
+<picture><source media="(max-width:759px)" srcset="assets/front-m.webp" width="1000" height="761"><img src="assets/front.webp" width="1920" height="722" loading="lazy" decoding="async" alt="The front of the shop: a yellow Eastside Automotive sign over Auto Repairing, 500 So. Main painted on the wall, and a maple in full fall color"></picture>
+<div class="works"><div><h2 id="wh">Yes, we work on those.</h2>
+<p class="makes" id="makes"><span data-m="Acura">Acura,</span> <span data-m="Audi">Audi,</span> <span data-m="BMW">BMW,</span> <span data-m="Buick">Buick,</span> <span data-m="Cadillac">Cadillac,</span> <span data-m="Chevrolet">Chevrolet,</span> <span data-m="Chrysler">Chrysler,</span> <span data-m="Dodge">Dodge,</span> <span data-m="Ford">Ford,</span> <span data-m="GMC">GMC,</span> <span data-m="Honda">Honda,</span> <span data-m="Infiniti">Infiniti,</span> <span data-m="Isuzu">Isuzu,</span> <span data-m="Jaguar">Jaguar,</span> <span data-m="Jeep">Jeep,</span> <span data-m="Kia">Kia,</span> <span data-m="Lexus">Lexus,</span> <span data-m="Mazda">Mazda,</span> <span data-m="Mercedes">Mercedes,</span> <span data-m="Mitsubishi">Mitsubishi,</span> <span data-m="Nissan">Nissan,</span> <span data-m="Oldsmobile">Oldsmobile,</span> <span data-m="Pontiac">Pontiac,</span> <span data-m="Porsche">Porsche,</span> <span data-m="Saab">Saab,</span> <span data-m="Scion">Scion,</span> <span data-m="Smart">Smart,</span> <span data-m="Subaru">Subaru,</span> <span data-m="Suzuki">Suzuki,</span> <span data-m="Toyota">Toyota,</span> <span data-m="Volkswagen">Volkswagen,</span> <span data-m="Volvo">Volvo,</span> and others. Cars and trucks both.</p></div>
+<div class="fix"><h3>We fix everything mechanical, like</h3><ul><li>Air conditioning</li><li>Axles and brakes</li><li>Clutch and transmission</li><li>Electronics and sensors</li><li>Suspension and wheel bearings</li></ul></div></div>
+</section>
+
+<section class="lou" aria-label="A customer review">
+<blockquote>“Lou helped me out of a deeply dumb self-inflicted problem I caused working on my own car.”</blockquote>
+<p>Customer review, posted on loc8nearme.com</p>
+</section>
+
+<section class="day" id="hours" aria-labelledby="dh">
+<h2 id="dh">We close at four.</h2><p class="state" id="state">Monday to Friday, 8:30 to 4. So call in the morning.</p>
+<svg viewBox="0 0 1000 300" aria-hidden="true"><path class="tr" pathLength="1" d="M10 290A620 620 0 0 1 990 290"/><path class="go" id="go" pathLength="1" d="M10 290A620 620 0 0 1 990 290"/><circle class="now" id="now" r="21" cx="990" cy="290"/></svg>
+<div class="ends"><span>8:30 AM</span><span>4 PM</span></div>
+<dl><div><dt>Monday to Friday</dt><dd>8:30 AM to 4 PM</dd></div><div><dt>Saturday</dt><dd>By appointment only</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl>
+</section>
+
+<section class="end" id="ask" aria-labelledby="eh">
+<div class="car"><img src="assets/beetle.webp" width="1100" height="1062" loading="lazy" decoding="async" alt="A cream Volkswagen Beetle beside a rusty outdoor lift, both reflected in the wet concrete behind the shop"></div>
+<div class="ask"><h2 id="eh">Let's clear this up.</h2>
+<a class="num" href="tel:+15099628484">(509) 962-8484</a>
+<form id="form" novalidate><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>What's it doing?<textarea name="msg" rows="3"></textarea></label><button class="btn y" type="submit">Request a quote</button><p class="note" role="status"></p></form>
+<address>500 South Main Street, Ellensburg, WA 98926<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=500+South+Main+Street+Ellensburg+WA+98926">Get directions</a></address></div>
+</section>
+</main>
+<div class="bar off"><a href="tel:+15099628484">Call (509) 962-8484</a><a href="#ask">Request a quote</a></div>
+<footer class="foot"><span>Eastside Automotive Inc, Ellensburg, WA</span><a href="#top">Once more with the wiper</a></footer>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+var d=document,W=window,R=d.documentElement,$=function(s,r){return(r||d).querySelector(s)},$$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};
+var n=$('#nav'),t=$('.nav-toggle');
+function menu(o){n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');d.body.style.overflow=o?'hidden':''}
+t.addEventListener('click',function(){menu(!n.classList.contains('open'))});$$('.nav-links a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){menu(false);t.focus()}});addEventListener('resize',function(){if(innerWidth>768&&n.classList.contains('open'))menu(false)});
+$('#form').addEventListener('submit',function(e){e.preventDefault();$('.note').textContent='This is a preview, so the form is not connected yet. Call (509) 962-8484.'});
+var cb=$('.bar'),gt=$('#ask');function chrome(){cb.classList.toggle('off',scrollY<innerHeight*.5||gt.getBoundingClientRect().top<innerHeight*.7)}addEventListener('scroll',chrome,{passive:true});chrome();
+
+/* the sentence, and the makes on their list */
+var mk=$('#makes'),S={},ms='Acura Audi BMW Buick Cadillac Chevrolet Chrysler Dodge Ford GMC Honda Infiniti Isuzu Jaguar Jeep Kia Lexus Mazda Mercedes Mitsubishi Nissan Oldsmobile Pontiac Porsche Saab Scion Smart Subaru Suzuki Toyota Volkswagen Volvo'.split(' ');
+$$('#say select').forEach(function(s){S[s.dataset.k]=s});
+ms.forEach(function(m){S.make.add(new Option(m,m))});
+if(!(W.CSS&&CSS.supports('field-sizing','content'))){var me=d.createElement('span');me.style.cssText='position:absolute;visibility:hidden;white-space:pre;left:0;top:0';$('#say').append(me)}
+var ta=$('textarea');
+function tell(){var c=S.can.selectedIndex;
+ $$('span',mk).forEach(function(x){x.classList.toggle('me',x.dataset.m===S.make.value)});
+ $('#hint').firstChild.textContent=c===2?'The price of a tow can be staggering. Call before you book one: ':c===1?'Call before you try to bring it over: ':'Or say it out loud: ';
+ if(me)$$('#say select').forEach(function(s){me.textContent=s.options[s.selectedIndex].text;s.style.width='calc('+Math.ceil(me.offsetWidth+2)+'px + .95em)'})}
+d.addEventListener('change',function(e){if(e.target.closest('#say'))tell()});if(d.fonts)d.fonts.ready.then(tell);
+$('#use').addEventListener('click',function(){if(!ta.value||ta._own){ta.value='My '+S.make.value+' '+S.does.value+' '+S.when.value+'. It '+S.can.value+'.';ta._own=1}});ta.addEventListener('input',function(){ta._own=0});
+
+/* the working day, by the posted hours and Ellensburg time */
+(function(){var go=$('#go'),nw=$('#now');function at(f){var a=Math.asin(490/620),x=-a+2*a*f;nw.setAttribute('cx',500+620*Math.sin(x));nw.setAttribute('cy',290+620*Math.cos(a)-620*Math.cos(x));go.style.strokeDasharray=f+' 2'}
+ try{var q={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'long',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){q[x.type]=x.value});
+ var m=+q.hour*60+ +q.minute,D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],i=D.indexOf(q.weekday),wk=i>0&&i<6,o=510,c=960,s=$('#state');
+ if(wk&&m>=o&&m<c){var l=c-m,h=Math.floor(l/60);at((m-o)/(c-o));s.textContent='We are open right now, for another '+(h?h+(h>1?' hours':' hour')+(l%60?' and ':''):'')+(l%60||!h?l%60+(l%60===1?' minute':' minutes'):'')+'.'}
+ else{var nx=wk&&m<o?'today':i===5||i===6||(i===0)?'Monday':'tomorrow';nw.remove();go.style.strokeDasharray='1 0';go.style.opacity=.45;s.textContent='We are closed right now. Back '+nx+' at 8:30.'+(i===6?' Saturdays are by appointment.':'')}}catch(e){nw.remove()}})();
+
+if(!R.classList.contains('cine'))return;
+d.addEventListener('DOMContentLoaded',function(){
+if(!W.gsap||!W.ScrollTrigger){R.classList.remove('cine');return}
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+
+/* Measured in a copy of the photo 1280 wide and 960 tall. A circle fitted to its rainbow: center 597,1220, radius 1015. */
+var st={cam:0,th:-1.25,dry:0,lit:0,ink:1},G=null,PH=960;
+function view(c,X,V){var as=X/V,w1,x1,h1,y1,w0,x0,y0;
+ if(as<1){w1=760+(as-.46)*1000;h1=w1/as;x1=140-(as-.46)*300;y1=924-h1;w0=770*as;x0=597-w0/2;y0=150}
+ else{w1=Math.min(1240,800*as);h1=w1/as;x1=1280-w1;y1=Math.min(95,930-h1);w0=w1*.88;x0=597-w0/2;y0=108}
+ var e=c*c*(3-2*c),w=w0*Math.pow(w1/w0,e),k=Math.abs(w1-w0)<1?e:(w-w0)/(w1-w0);return[x0+(x1-x0)*k,y0+(y1-y0)*k,w]}
+
+var VS='#version 300 es\nvoid main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(p,0,1);}';
+var FS=`#version 300 es
+precision highp float;uniform sampler2D t,ti;uniform vec2 R;uniform vec3 C;uniform float TW,TH,D,LT,T,IA,WT;uniform vec4 RI,LO;out vec4 o;
+const vec2 O=vec2(597.,1220.);const float Q=1015.;
+float h1(vec2 p){p=fract(p*vec2(.1031,.1130));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+vec3 h3(vec2 p){return vec3(h1(p),h1(p+17.7),h1(p+51.3));}
+float L0;
+/* the photo, with its plain sky carried on above the top edge */
+vec3 P(vec2 p,float l){float up=max(0.,16.-p.y);vec2 u=vec2(clamp(p.x,2.,1278.),clamp(p.y,16.,958.))/vec2(1280.,960.);
+ vec3 c=textureLod(t,u,max(l,mix(L0,5.5,smoothstep(0.,40.,up)))).rgb;c=mix(c,vec3(.60,.61,.645),smoothstep(0.,420.,up)*.7);
+ return c*mix(.52,1.,smoothstep(-420.,170.,p.y));}
+vec3 S(vec2 p,float l){vec3 c=P(p,l);vec2 q=p-O;float r=length(q),b=smoothstep(Q-62.,Q-34.,r)*smoothstep(Q+30.,Q+8.,r);
+ if(b*LT>0.){vec2 n=q/r;vec3 a=P(p,2.4),g=(P(O+n*(Q-95.),4.6)+P(O+n*(Q+62.),4.6))*.5;float s=smoothstep(-1.02,-.92,TH-atan(q.x,-q.y)-1.)*smoothstep(70.,150.,p.x)*smoothstep(1240.,1130.,p.x);c+=(a-g+.012)*b*LT*s*2.6;}
+ return pow(c,vec3(1.1))*1.07;}
+/* one size of still water beads: normal in xy, body in z */
+vec3 beads(vec2 u,float k){vec2 i=floor(u),f=fract(u)-.5;vec3 h=h3(i+k);vec2 e=f-(h.xy-.5)*.55;e.x+=.18*e.y*sin(h.x*40.);float r=.05+.3*h.z*h.z*h.z,l=length(e*vec2(1.,.86));float m=smoothstep(r,r*.72,l);return vec3(e/r*m,m);}
+/* drops that let go and run: normal, body, and the clear track above them */
+vec4 runs(vec2 u,float n,float k){float c=floor(u.x*n);vec3 h=h3(vec2(c,k));float a=1.05+.5*h.y,v=u.y*a+T*(.10+.16*h.z)+h.x*9.+.06*sin(T*1.7+h.y*30.),ce=floor(v);vec3 g=h3(vec2(c,ce+k*7.));if(g.x>.55)return vec4(0.);
+ float w=(g.y-.5)*.5+.09*sin(u.y*13.+g.z*20.),dx=(fract(u.x*n)-.5-w)/n,fy=fract(v)-.22,dy=fy/a,r=(.011+.013*g.z)*(9./n);
+ vec2 e=vec2(dx,dy*(dy>0.?.62:.95));float m=smoothstep(r,r*.7,length(e)),tr=smoothstep(r*.72,r*.4,abs(dx))*step(0.,dy)*smoothstep(.72,.1,fy);return vec4(e/r*m,m,tr);}
+void main(){vec2 fc=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),p=C.xy+fc/R.x*C.z,u=gl_FragCoord.xy/R.y;L0=max(0.,log2(TW/1280.*C.z/R.x));
+ vec2 q=p-O;float r=length(q),a=atan(q.x,-q.y),dd=(TH-a)*r,tip=Q+14.;
+ float done=smoothstep(-3.,5.,dd)*smoothstep(tip+5.,tip-3.,r+2.*sin(a*90.));
+ float out_=1.-smoothstep(0.,1.,(D*1500.-max(0.,r-tip))/330.);
+ float wet=(1.-done)*out_;wet=mix(wet,0.,smoothstep(.75,1.,D));
+ vec3 c=S(p,0.);
+ /* thin lines of water the rubber leaves behind */
+ float be=done*exp(-max(dd,0.)/170.)*(1.-D);float sl=smoothstep(.80,1.,h1(vec2(floor(r*.42),3.)))*be;if(sl>.01)c=mix(c,S(p+q/r*14.,1.)*1.2+.03,sl*.6);
+ if(wet>.002){
+  float sc=WT;vec3 b=beads(u*vec2(17.)*sc,1.),b2=beads(u*vec2(36.)*sc+7.,5.);vec4 w=runs(u,7.*sc,2.),w2=runs(u+.37,11.*sc,9.);
+  float ink=0.;vec2 iu=(p-RI.xy)/RI.zw;if(IA>0.&&iu.x>0.&&iu.y>0.&&iu.x<1.&&iu.y<1.)ink=texture(ti,iu).a*IA;
+  /* fewer drops behind the small print */
+  vec2 lq=max(abs(fc-LO.xy)-LO.zw,0.)/R.y;float cl=smoothstep(.0,.07,length(lq));b*=cl;b2*=cl;w*=cl;w2*=cl;
+  vec2 nn=b.xy+b2.xy*.7+w.xy*1.2+w2.xy;float m=clamp(b.z+b2.z*.8+w.z+w2.z,0.,1.);
+  float bul=exp(-pow((dd+9.)/8.,2.))*smoothstep(tip+4.,tip-6.,r)*step(300.,r);
+  vec3 fog=mix(P(p,5.6),vec3(.84,.852,.875),.70)*(.97+.05*h1(floor(fc*.5)));
+  vec3 thr=S(p+nn*C.z*.035,.5);
+  float clr=max(max(w.w,w2.w)*.55,ink);
+  vec3 g=mix(fog,mix(thr,mix(vec3(.105,.11,.135),S(p,.6)*.38,.45),ink),clamp(max(clr,m*.86),0.,1.));
+  /* light in the water */
+  float hi=smoothstep(.35,.9,dot(nn,normalize(vec2(-.5,.8))))*m,lo=smoothstep(.3,1.,dot(nn,normalize(vec2(.4,-.9))))*m;g=mix(g,vec3(.97),hi*.55*(1.-ink*.75));g*=1.-lo*.38*(1.-ink);
+  g=mix(g,S(p+vec2(26.,-18.),1.)*1.15+.12,bul*.8);
+  c=mix(c,g,wet);}
+ /* the blade itself, close to the eye and so a little soft */
+ float ab=abs(dd-1.),bl=smoothstep(8.5,4.,ab)*smoothstep(300.,310.,r)*smoothstep(tip+3.,tip-3.,r),am=smoothstep(12.,5.,abs(dd-14.+r*.012))*smoothstep(730.,722.,r);
+ float k=max(bl,am)*step(abs(TH),1.22);c=mix(c,vec3(.075,.08,.095)+.10*smoothstep(3.,0.,abs(dd-4.))*bl,k*.96);
+ c+=(h1(fc+T)-.5)*.012;o=vec4(c,1.);}`;
+
+function start(done){
+ var cv=d.createElement('canvas'),home=$('.home');cv.setAttribute('aria-hidden','true');var g=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});if(!g)return;
+ var B=g.createProgram();[[g.VERTEX_SHADER,VS],[g.FRAGMENT_SHADER,FS]].forEach(function(q){var s=g.createShader(q[0]);g.shaderSource(s,q[1]);g.compileShader(s);g.attachShader(B,s)});g.linkProgram(B);
+ var px=g.getExtension('KHR_parallel_shader_compile');
+ (function poll(n){if(px&&n<90&&!g.getProgramParameter(B,px.COMPLETION_STATUS_KHR))return setTimeout(poll,40,n+1);if(g.getProgramParameter(B,g.LINK_STATUS))done(rig())})(0);
+ function rig(){var U={},c=g.getProgramParameter(B,g.ACTIVE_UNIFORMS);for(var i=0;i<c;i++){var k=g.getActiveUniform(B,i).name;U[k]=g.getUniformLocation(B,k)}
+ function tex(unit,el,mip){var t=g.createTexture();g.activeTexture(g.TEXTURE0+unit);g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,el);[[g.TEXTURE_MIN_FILTER,mip?g.LINEAR_MIPMAP_LINEAR:g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]].forEach(function(q){g.texParameteri(g.TEXTURE_2D,q[0],q[1])});if(mip)g.generateMipmap(g.TEXTURE_2D);return t}
+ var X=0,V=0,run=0,last=0,T=3,idle=0,dead=false,ready=false,on=true,it,ri=[0,0,1,1],lo=[0,0,0,0],tw=1280;
+ g.useProgram(B);g.uniform1i(U.t,0);g.uniform1i(U.ti,1);home.append(cv);
+ function words(){var h=$('h1'),B0=home.getBoundingClientRect(),L=$$('.ln',h),bx=L.map(function(l){var r=l.getBoundingClientRect();return[r.left-B0.left,r.top-B0.top,r.width,r.height]}),pad=20,x0=Math.min.apply(0,bx.map(function(b){return b[0]}))-pad,x1=Math.max.apply(0,bx.map(function(b){return b[0]+b[2]}))+pad,y0=bx[0][1]-pad,e=bx[bx.length-1],y1=e[1]+e[3]+pad,k=Math.min(2,W.devicePixelRatio||1);
+  var c2=d.createElement('canvas');c2.width=Math.ceil((x1-x0)*k);c2.height=Math.ceil((y1-y0)*k);var x=c2.getContext('2d'),cs=getComputedStyle(L[0]);x.scale(k,k);x.font=cs.fontSize+' Krona';if('letterSpacing'in x)x.letterSpacing=cs.letterSpacing;x.lineJoin='round';L.forEach(function(l,i){var m=x.measureText(l.textContent),a=m.fontBoundingBoxAscent,z=m.fontBoundingBoxDescent;x.fillText(l.textContent,bx[i][0]-x0,bx[i][1]-y0+(bx[i][3]-a-z)/2+a)});
+  if(it)g.deleteTexture(it);it=tex(1,c2);var v=view(0,X,V),s=v[2]/X;ri=[v[0]+x0*s,v[1]+y0*s,(x1-x0)*s,(y1-y0)*s]}
+ function size(){X=home.clientWidth;V=home.clientHeight;var dp=Math.min(W.devicePixelRatio||1,X>820?1.6:1.5),w=Math.round(X*dp),h=Math.round(V*dp);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}var b=home.getBoundingClientRect(),l=$('.low').getBoundingClientRect(),k=w/X;lo=[(l.left+l.width/2-b.left)*k,(l.top+l.height/2-b.top)*k,l.width/2*k,l.height/2*k];if(ready)words();wake()}
+ function frame(ts){run=0;if(dead||!ready)return;var dt=Math.min(.033,(ts-last)/1000||.016);last=ts;idle+=dt;var live=idle<5&&st.dry<1;if(live)T+=dt;var v=view(st.cam,X,V);
+  g.viewport(0,0,cv.width,cv.height);g.uniform2f(U.R,cv.width,cv.height);g.uniform3f(U.C,v[0],v[1],v[2]);g.uniform1f(U.TW,tw);g.uniform1f(U.TH,st.th);g.uniform1f(U.D,st.dry);g.uniform1f(U.LT,st.lit);g.uniform1f(U.T,T);g.uniform1f(U.IA,st.ink);g.uniform1f(U.WT,X<V?.8:1);g.uniform4f(U.RI,ri[0],ri[1],ri[2],ri[3]);g.uniform4f(U.LO,lo[0],lo[1],lo[2],lo[3]);g.drawArrays(g.TRIANGLES,0,3);
+  if(!cv.classList.contains('on')){cv.classList.add('on');R.classList.add('gl')}if(on&&live&&!d.hidden)ask()}
+ function ask(){if(!run&&!dead&&on)run=requestAnimationFrame(frame)}
+ function wake(){idle=0;ask()}
+ new IntersectionObserver(function(e){on=e[0].isIntersecting;if(on)wake()}).observe($('.scene'));
+ var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(home.clientWidth!==X||Math.abs(home.clientHeight-V)>2)size()},120)});
+ d.addEventListener('visibilitychange',function(){if(!d.hidden)ask()});
+ cv.addEventListener('webglcontextlost',function(){dead=true;G=null;cv.remove();R.classList.remove('gl');draw()});
+ return{wake:wake,ready:function(){var r=$('.shop img');return Promise.all([r.decode().then(function(){return W.createImageBitmap?createImageBitmap(r):r}),d.fonts.load('40px Krona')]).then(function(q){tw=q[0].width;tex(0,q[0],1);ready=true;$('h1').style.opacity='';size()})}}}}
+
+/* without the shader: the fogged picture clears to the real one */
+function draw(){if(G)return G.wake();if(R.classList.contains('gl'))return;var a=Math.max(0,Math.min(1,(st.th+.9)/1.2));$('.fog').style.opacity=1-a;$('h1').style.opacity=1-Math.min(1,a*2)}
+gsap.set('.done h2',{rotation:-16,opacity:0});
+gsap.timeline({defaults:{ease:'none'},onUpdate:draw,scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.45,invalidateOnRefresh:true}})
+ .to('.low',{autoAlpha:0,duration:.08},.07)
+ .to(st,{th:1.25,duration:.6,ease:'sine.inOut'},.03).to(st,{cam:1,duration:.55,ease:'sine.inOut'},.2).to(st,{lit:1,duration:.4},.2)
+ .to(st,{dry:1,duration:.26,ease:'sine.in'},.56).to('.gr',{opacity:1,duration:.1},.76)
+ .set('.done',{visibility:'visible'},.62).to('.done h2',{rotation:0,duration:.24,ease:'power2.out'},.63).to('.done h2',{opacity:1,duration:.1},.65).fromTo('.done p',{opacity:0},{opacity:1,duration:.08},.82).to({},{duration:.06},.94);
+if(d.fonts&&d.fonts.ready)d.fonts.ready.then(function(){ScrollTrigger.refresh()});
+function boot(){start(function(o){if(!o)return;G=o;o.ready().then(draw).catch(function(){G=null})})}
+if(d.readyState==='complete')setTimeout(boot,60);else addEventListener('load',function(){setTimeout(boot,60)});
+$$('.low a').forEach(function(a){a.addEventListener('focus',function(){if(scrollY>innerHeight*.15&&a.matches(':focus-visible'))scrollTo({top:0,behavior:'instant'})})});
+});
+})();
+</script>
+</body>
+</html>
